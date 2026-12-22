@@ -61,7 +61,7 @@ def store_model(model: GradientBoostingClassifier, model_path:str):
         pickle.dump(model,file)
 
 import mlflow
-mlflow.set_tracking_uri("https://github.com/email4prasanth/mlflow_exp_dagshub.git")
+mlflow.set_tracking_uri("https://dagshub.com/email4prasanth/mlflow_exp_dagshub.mlflow")
 mlflow.set_experiment("water_flow_gb")
 import dagshub
 dagshub.init(repo_owner='email4prasanth', repo_name='mlflow_exp_dagshub', mlflow=True)
