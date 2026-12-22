@@ -9,7 +9,7 @@ import pickle
 from sklearn.ensemble import GradientBoostingClassifier
 import json
 from sklearn.metrics import f1_score, accuracy_score, recall_score, precision_score
-import mlflow
+
 
 from sklearn.metrics import confusion_matrix
 from matplotlib import pyplot as plt
