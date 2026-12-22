@@ -153,6 +153,9 @@ def main():
             test_df = mlflow.data.from_pandas(test_processed_data)
             mlflow.log_input(train_df)
             mlflow.log_input(test_df)
+
+            mlflow.set_tag("author", "prasanth")
+            mlflow.set_tag("model","gb")
             
     except Exception as e:
         print(f"Error in model mlflow experiment tracking:{e}")
